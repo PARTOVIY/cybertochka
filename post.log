@@ -1,0 +1,132 @@
+{
+    "group_id":222786661,
+    "type":"market_order_new",
+    "event_id":"1ecef27d4d7b5ec839c4777fbd7ea0444f846029",
+    "v":"5.199",
+    "object":{
+        "id":389133,
+        "group_id":222786661,
+        "user_id":239058082,
+        "date":1710498680,
+        "status":0,
+        "items_count":1,
+        "total_price":{
+            "amount":"85000",
+            "currency":{
+                "id":643,
+                "name":"RUB",
+                "title":"₽"
+            },
+            "text":"850 ₽",
+            "price_type":0,
+            "price_unit":0
+        },
+        "display_order_id":"239058082-389133",
+        "merchant_comment":"",
+        "tags":[],
+        "discount":{
+            "amount":"-15000",
+            "currency":{
+                "id":643,
+                "name":"RUB",
+                "title":"₽"
+            },
+            "text":"-150 ₽",
+            "price_type":0,
+            "price_unit":0
+        },
+        "promo_code":{
+            "name":"ALTSTORE"
+        },
+        "preview_order_items":[
+        {
+            "owner_id":-222786661,
+            "item_id":8414183,
+            "price":{
+                "amount":"100000",
+                "currency":{
+                    "id":643,
+                    "name":"RUB",
+                    "title":"₽"
+                },
+                "text":"1 000 ₽"
+            },
+            "quantity":1,
+            "item":{
+                "availability":0,
+                "category":{
+                    "inner_type":"market_market_category_nested",
+                    "id":30257,
+                    "name":"Настенные светильники",
+                    "is_v2":true,
+                    "parent":{
+                        "inner_type":"market_market_category_nested",
+                        "id":20025,
+                        "name":"Освещение",
+                        "is_v2":true,
+                        "parent":{
+                            "inner_type":"market_market_category_nested",
+                            "id":10003,
+                            "name":"Дом и дача",
+                            "is_v2":true
+                        }
+                    }
+                },
+                "description":"testing pesting neon store",
+                "id":8414183,
+                "owner_id":-222786661,
+                "price":{
+                    "amount":"100000",
+                    "currency":{
+                        "id":643,
+                        "name":"RUB",
+                        "title":"₽"
+                    },
+                    "text":"1 000 ₽",
+                    "price_type":0,
+                    "price_unit":0
+                },
+                "title":"test",
+                "date":1710498647,
+                "is_owner":true,
+                "is_adult":false,
+                "thumb_photo":"https:\/\/sun13-1.userapi.com\/impg\/Ygur4SC1HeqCpmhSZ5eznG4-J3SxcrfN6E64wQ\/Du8VYdjYfkY.jpg?size=0x400&crop=0.008,0.008,0.984,0.984&quality=95&sign=8e1f1c2c1a32ee888fd0aaa98b573525&c_uniq_tag=ipRvPK6hdZXPlu1cNOnFxlj5LhVMgWDd9HO75FawJjM",
+                "cart_quantity":0,
+                "csrf_hashes":"fav=cd87b404b5ce1fc1c1&wishlist=31d0aa2d69d6a60e56",
+                "item_rating":{
+                    "rating":0.000000,
+                    "reviews_count":0,
+                    "reviews_count_text":"Нет отзывов"
+                }
+            },
+            "title":"test",
+            "photo":{
+                "album_id":-105,
+                "date":1710498680,
+                "id":457257833,
+                "owner_id":239058082,
+                "text":"",
+                "web_view_token":"3478a318a8a0d656bb",
+                "has_tags":false
+            },
+            "variants":[],
+            "can_add_review":false
+        }],
+        "delivery":{
+            "address":"Челябинск, Улица, дом: Пр кт Победы 289, Подъезд: 1, Этаж: 3, Квартира\/офис: 15",
+            "type":"Курьерская доставка",
+            "type_id":"courier"
+        },
+        "recipient":{
+            "name":"Тиссен Артём",
+            "phone":"89514801137",
+            "display_text":"Тиссен Артём, 89514801137"
+        },
+        "payment":{
+            "status":"Не оплачено",
+            "payment_status":"not_paid"
+        },
+        "payment_action":{
+            "button_title":"Оплатить"
+        },
+"seller":{"title":"Магазин","name":"neon.store | неоновые вывески Челябинск","group_id":222786661,"contact_id":-222786661},"is_viewed_by_admin":false,"date_viewed":0,"can_add_review":false}}

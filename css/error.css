@@ -1,0 +1,73 @@
+@font-face { 
+    font-family: "BenderBlack";
+    src: url("../fonts/BenderBlack/BenderBlack.eot"),
+    url("../fonts/BenderBlack/BenderBlack.woff") format("woff"),
+    url("../fonts/BenderBlack/BenderBlack.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+@font-face { 
+    font-family: "BenderBold";
+    src: url("../fonts/BenderBold/BenderBold.eot"),
+    url("../fonts/BenderBold/BenderBold.woff") format("woff"),
+    url("../fonts/BenderBold/BenderBold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+@font-face { 
+    font-family: "BenderRegular";
+    src: url("../fonts/BenderRegular/BenderRegular.eot"),
+    url("../fonts/BenderRegular/BenderRegular.woff") format("woff"),
+    url("../fonts/BenderRegular/BenderRegular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+@font-face { 
+    font-family: "BenderLight";
+    src: url("../fonts/BenderLight/BenderLight.eot"),
+    url("../fonts/BenderLight/BenderLight.woff") format("woff"),
+    url("../fonts/BenderLight/BenderLight.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+body {
+    text-shadow: 0 .05rem .1rem rgba(0, 0, 0, .5);
+    box-shadow: inset 0 0 5rem rgba(0, 0, 0, .5);
+    font-family: BenderBold;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: top;
+    flex-direction: column;
+    min-height: -webkit-fill-available;
+    height: 100vh;
+    background: rgb(26, 26, 26);
+}
+.errorcontent{
+    margin: auto;
+}
+footer{
+    padding: 2rem;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+.backbooking{
+    color: rgba(255, 255, 255, 0.46);
+    transition: all 0.25s ease 0s;
+}
+.backbooking:hover {
+    color: rgba(255, 255, 255, 0.584);
+}
+.watermark {
+    color: rgba(255, 255, 255, 0.46);
+    transition: all 0.25s ease 0s;
+}
+.watermark:hover {
+    color: rgba(255, 255, 255, 0.584);
+}
+.watermark > span {
+    color: rgb(255, 255, 255);
+}

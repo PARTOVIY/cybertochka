@@ -1,0 +1,44 @@
+section > content {
+    padding: 2rem 15vw;
+    flex-direction: row;
+}
+div.mystats {
+    flex: 1 1;
+    background: rgb(19, 19, 19);
+    padding: 1rem;
+    border-radius: 1rem;
+    text-align: left;
+    display: flex;
+}
+div.ratingtable {
+    flex: 3 3;
+    font-family: monospace;
+}
+div.ratingtable thead tr th:nth-child(1),  div.ratingtable tbody tr td:nth-child(1){
+    text-align: left;
+}
+div.ratingtable thead tr th:last-child,  div.ratingtable tbody tr td:last-child{
+    text-align: right;
+}
+table {
+    border-collapse: separate;
+    border-spacing: 0 .25rem;
+}
+td,th{
+    padding: 1rem!important;
+    border: unset;
+}
+tr {
+    background: #131313;
+}
+td:first-child, th:first-child{
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+}
+td:last-child, th:last-child{
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+.table {
+    --bs-table-hover-color: #ff0000;
+}
